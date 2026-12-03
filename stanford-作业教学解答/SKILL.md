@@ -15,9 +15,9 @@ Use the assigned edition, starter code and submission instructions. Map each wri
 
 ## Solutions | 解答
 
-Give each independently numbered part one page. Keep official numbering. Use bold roman-numbered headings for the quantities, claims or comparisons the question asks for. Where a proof needs several steps, name the intermediate result that the next step uses. Write the body for a reader returning to the subject. Explain what is given, carry one calculation through the difficult step, and show why it answers the question. Follow a worked example with the general argument when proof is required.
+Give each independently numbered part one page. Keep official numbering. Use bold roman-numbered headings for the quantities, claims or comparisons the question asks for. Where a proof needs several steps, name the intermediate result that the next step uses. Write for a reader returning to the subject. State what is given and what each unfamiliar symbol stands for in this problem. At the hard step, explain in everyday words how one line follows from the last. If small numbers help, work through them, then return to the formula. Say how the result answers the question. Follow a worked example with the general argument when proof is required. When polishing wording alone, keep the headings, formulas, values, figures and conclusions.
 
-每个独立小问占一页，保留原题号。用粗体罗马序号小标题标明题目所求的量、待证命题或比较对象。证明需要分步时，写明下一步要用到的中间结果。正文讲给重新学这门课的人听。先说明已知条件，带读者算过最容易卡住的一步，再说明这一步为什么能回答原题。证明题用例子建立直觉，再交代一般情形成立的理由。
+每个独立小问占一页，保留原题号。用粗体罗马序号小标题标明题目所求的量、待证命题或比较对象。证明需要分步时，写明下一步要用到的中间结果。正文讲给重新学这门课的人听。先交代已知条件，说清生疏的符号在这道题里指什么。遇到容易卡住的一步，用日常的话解释为什么能从上一行推到下一行。需要时，代入一组能心算的数，再回到原式。说清算出的结果怎样回答原题。证明题用例子建立直觉，再交代一般情形成立的理由。只润色文字时，保留原有小标题、公式、数值、图表和结论。
 
 Run the required code on the specified inputs and check any supplied tests. Record the split, seed and stopping rule when they affect the result. Link reported numbers and curves to that run. Label a hand-sized teaching example separately from the experiment.
 
