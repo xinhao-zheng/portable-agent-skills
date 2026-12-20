@@ -122,6 +122,6 @@ UTF-8 without BOM. · UTF-8，无 BOM。
 
 ## License | 许可
 
-The repository's instructions and documentation use the [MIT License](LICENSE). Referenced materials and third-party marks belong to their respective owners.
+The repository's instructions and documentation use [MITNC-1.0](LICENSE). Referenced materials and third-party marks belong to their respective owners.
 
-本仓库的技能指令与文档采用 MIT 许可。引用材料与第三方标识归各自权利人所有。
+本仓库的技能指令与文档采用 [MITNC-1.0](LICENSE)。引用材料与第三方标识归各自权利人所有。
